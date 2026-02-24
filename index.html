@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>База знаний — Школа сада</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -266,6 +266,38 @@
       padding: 60px 20px 40px;
     }
   }
+
+  @media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    .sidebar {
+      transform: translateX(-100%);
+      transition: transform 0.25s ease;
+      width: 280px;
+    }
+    .sidebar.open { transform: translateX(0); box-shadow: 4px 0 20px rgba(0,0,0,0.15); }
+    .main {
+      margin-left: 0 !important;
+      padding: 60px 16px 40px !important;
+      max-width: 100% !important;
+    }
+    .page-title { font-size: 1.2rem; }
+    .main-header h1 { font-size: 1.4rem; }
+    .page-content { font-size: 0.9rem; }
+    .page-content pre { font-size: 0.78rem; padding: 12px; }
+    .page-content table { font-size: 0.8rem; }
+    .page-content img { width: 100%; height: auto; }
+    .wiki-page { margin-bottom: 36px; }
+    .section-title { margin-top: 32px; }
+  }
+
+  @media (max-width: 480px) {
+    .main { padding: 56px 12px 32px !important; }
+    .page-title { font-size: 1.1rem; }
+    .page-content { font-size: 0.88rem; line-height: 1.7; }
+    .callout { padding: 10px 12px; gap: 8px; }
+    .page-content ul, .page-content ol { padding-left: 16px; }
+  }
+
 </style>
 </head>
 <body>
